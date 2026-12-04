@@ -17,11 +17,5 @@ I've got a bunch of projects, but my favorite is [anything-llm]((https://github.
 - Hobbies: anime, games, building things
 
 #### Tech Stack & Tools:
-![Python](https://shields.io)
-![PyTorch](https://shields.io)
-![scikit-learn](https://shields.io)
-![Pandas](https://shields.io)
-![Hugging Face](https://shields.io)
-![Ollama](https://shields.io)
-![Docker](https://shields.io)
-![Ubuntu](https://shields.io)
+[![My Skills](https://skillicons.dev)](https://skillicons.dev)
+
