@@ -16,6 +16,4 @@ I've got a bunch of projects, but my favorite is [anything-llm]((https://github.
 - Reincarnated as a slime is my favorite anime
 - Hobbies: anime, games, building things
 
-#### Tech Stack & Tools:
-[![My Skills](https://skillicons.dev)](https://skillicons.dev)
 
