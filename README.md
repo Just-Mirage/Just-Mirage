@@ -11,9 +11,9 @@ My main tech stack is Python (mostly scikit, pandas, PyTorch and etc.), Ollama, 
 I've got a bunch of projects, but my favorite is [anything-llm]((https://github.com/Just-Mirage/anything-llm)) — a private RAG & AI Agent workspace built with Ollama, LlamaIndex, and Docker.
 
 #### Fun Facts:
-- I have two cats
-- I don't like tea without sugar
-- Reincarnated as a slime is my favorite anime
-- Hobbies: anime, games, building things
+- I have two cats😺
+- I don't like tea without sugar☕
+- Reincarnated as a slime is my favorite anime🎭
+- Hobbies: anime, games, building things💻
 
 
